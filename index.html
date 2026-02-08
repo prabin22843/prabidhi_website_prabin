@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Panel, Interactive Whiteboard, Digital Signage - INGSREEN</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<!-- Header – with company logo + name -->
+<header>
+<div id="header-placeholder"></div>
+
+<script>
+    fetch('header.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('header-placeholder').innerHTML = data;
+        })
+        .catch(err => console.error('Header load error:', err));
+</script>
+</header>
+
+<!-- Main Body Content (with top margin for fixed header) -->
+<main style="margin-top: 80px;">
+<section class="banner-carousel position-relative" style="width:100%; height:100vh; min-height:600px; overflow:hidden;">
+        <!-- Slides -->
+        <div class="carousel-slides">
+            <div class="slide active">
+                <img src="images/Banner1.jpg" alt="INGSREEN Banner 1" class="w-100 h-100 object-fit-cover">
+            </div>
+            <div class="slide">
+                <img src="images/Teacher co-pilot1.jpg" alt="INGSREEN Banner 2" class="w-100 h-100 object-fit-cover">
+            </div>
+            <div class="slide">
+                <img src="images/Banner2.jpg" alt="INGSREEN Banner 3" class="w-100 h-100 object-fit-cover">
+            </div>
+            <div class="slide">
+                <img src="images/Banner4.jpg" alt="INGSREEN Banner 4" class="w-100 h-100 object-fit-cover">
+            </div>
+        </div>
+
+        <!-- Optional: Text overlay (centered) – uncomment if you want -->
+        <!--
+        <div class="position-absolute top-50 start-50 translate-middle text-white text-center z-3">
+            <h1 class="display-3 fw-bold text-shadow">Welcome to INGSREEN</h1>
+            <p class="lead fs-3 text-shadow">Innovative Display & Interactive Solutions</p>
+        </div>
+        -->
+    </section>
+
+
+    
+
+    <!-- Main Product Classification Section -->
+   <!-- Main Product Classification Section -->
+<!-- Main Product Classification Section -->
+<section class="section bg-white text-center" id="products-section">
+    <div class="container">
+        <h1 class="mb-5">Main Product Classification</h1>
+        <div class="row g-4 justify-content-center">
+
+            <!-- 1. Interactive Flat Panel -->
+            <div class="col-md-4 col-lg-2">
+                <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden hover-lift">
+                    <img src="images/interactive.png"
+                         class="card-img-top"
+                         alt="Interactive Flat Panel"
+                         style="height:180px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Interactive Flat Panel</h5>
+                        <a href="productsofindex/interactive-flat-panel.html" class="btn btn-primary btn-sm mt-2">View More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Interactive Blackboard -->
+            <div class="col-md-4 col-lg-2">
+                <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden hover-lift">
+                    <img src="images/Interactive Blackboard.jpg"
+                         class="card-img-top"
+                         alt="Interactive Blackboard"
+                         style="height:180px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Interactive Blackboard</h5>
+                        <a href="./productsofindex/interactive-blackboard.html" class="btn btn-primary btn-sm mt-2">View More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Dual Screen -->
+            <div class="col-md-4 col-lg-2">
+                <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden hover-lift">
+                    <img src="images/13.3dualscreen1.jpg"
+                         class="card-img-top"
+                         alt="More Products"
+                         style="height:180px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Dual Screen Laptop</h5>
+                        <a href="productsofindex/dualscreen.html" class="btn btn-primary btn-sm mt-2">View More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Core i9 -->
+            <div class="col-md-4 col-lg-2">
+                <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden hover-lift">
+                    <img src="images/corei9laptop1.jpg"
+                         class="card-img-top"
+                         alt="Digital Signage"
+                         style="height:180px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Intel Core i9</h5>
+                        <a href="productsofindex/intelcorei9.html" class="btn btn-primary btn-sm mt-2">View More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Self-service Kiosk -->
+            <div class="col-md-4 col-lg-2">
+                <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden hover-lift">
+                    <img src="images/oemminilaptop.jpg"
+                         class="card-img-top"
+                         alt="Self-service Kiosk"
+                         style="height:180px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">OEM 2 in 1 Mini Laptop</h5>
+                        <a href="productsofindex/Oem8.html" class="btn btn-primary btn-sm mt-2">View More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Stand By Me Display -->
+            <div class="col-md-4 col-lg-2">
+                <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden hover-lift">
+                    <img src="images/Stand By Me Display.jpg"
+                         class="card-img-top"
+                         alt="Stand By Me Display"
+                         style="height:180px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Stand By Me Display</h5>
+                        <a href="productsofindex/standby.html" class="btn btn-primary btn-sm mt-2">View More</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Add this CSS for hover effect on cards (add to your style.css or inline) -->
+<style>
+    .hover-lift {
+        transition: all 0.4s ease;
+    }
+    .hover-lift:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15) !important;
+    }
+</style>
+<!-- Hot Products Section -->
+<section class="section bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">
+            Hot Products <a href="projects.html" class="btn btn-link">More Products +</a>
+        </h2>
+        <div class="row g-4">
+
+            <!-- 27 all in one pc -->
+            <div class="col-md-4">
+                <a href="hotproducts/27aio.html" class="text-decoration-none">
+                    <div class="card h-100 product-card" style="border-radius:12px; overflow:hidden; transition: all 0.4s;">
+                        <img src="../images/aiopc1.jpg"
+                             class="card-img-top"
+                             alt="All in One Capacitive Interactive Blackboard"
+                             style="height:350px; width:100%; object-fit:cover;">
+                        <div class="card-body text-center">
+                            <h5>27" All In One Desktop</h5>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- 23.8 all in one pc -->
+            <div class="col-md-4">
+                <a href="hotproducts/23.8aio.html" class="text-decoration-none">
+                    <div class="card h-100 product-card" style="border-radius:12px; overflow:hidden; transition: all 0.4s;">
+                        <img src="../images/23.8rotatingallinone1.jpg"
+                             class="card-img-top"
+                             alt="Floor Stand Digital Signage Kiosk"
+                             style="height:350px; width:100%; object-fit:cover;">
+                        <div class="card-body text-center">
+                            <h5>23.8 All In One Desktop</h5>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Interactive Panel 17 series -->
+            <div class="col-md-4">
+                <a href="hotproducts/interactive17.html" class="text-decoration-none">
+                    <div class="card h-100 product-card" style="border-radius:12px; overflow:hidden; transition: all 0.4s;">
+                        <img src="images/17series.png"
+                             class="card-img-top"
+                             alt="Interactive Panel 17 series"
+                             style="height:350px; width:100%; object-fit:cover;">
+                        <div class="card-body text-center">
+                            <h5>Interactive Panel 17 series</h5>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Optional hover style for cards -->
+<style>
+    .product-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+    .product-card img {
+        transition: transform 0.5s ease;
+    }
+    .product-card:hover img {
+        transform: scale(1.08);
+    }
+</style>
+
+<!-- Two side-by-side cards: Left = stacked images (no gap), Right = text + enhanced hover -->
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row g-4 align-items-stretch">
+      <!-- Left Card: Two images stacked vertically with NO GAP + strong hover -->
+      <div class="col-lg-6">
+        <div class="card border-0 shadow-xl overflow-hidden h-100 position-relative hover-lift">
+          <div class="position-relative overflow-hidden">
+            <!-- First image (top) -->
+            <img 
+              src="images/Teacher co-pilot2.jpg" 
+              alt="Teacher's Copilot" 
+              class="img-fluid w-100 transition-all duration-500 hover-zoom" 
+              style="display: block;"
+            >
+            <!-- Second image (bottom) – no gap -->
+            <img 
+              src="images/Teacher co-pilot1.jpg" 
+              alt="Teacher using Midas" 
+              class="img-fluid w-100 transition-all duration-500 hover-zoom" 
+              style="display: block; margin-top: -4px;"
+            >
+          </div>
+
+          <!-- Subtle gradient overlay on hover -->
+          <div class="position-absolute top-0 start-0 w-100 h-100 bg-gradient-to-t from-primary/30 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-500"></div>
+        </div>
+      </div>
+
+      <!-- Right Card: Text explanation + enhanced hover -->
+      <div class="col-lg-6">
+        <div class="card border-0 shadow-xl h-100 p-5 d-flex align-items-center hover-lift bg-gradient-to-br from-white to-gray-50">
+          <div class="text-center">
+            <div class="mb-4">
+              <i class="fas fa-chalkboard-teacher fa-4x text-primary pulse-icon"></i>
+            </div>
+            <h3 class="fw-bold mb-4 text-primary">Teacher's Co-Pilot</h3>
+            <p class="lead text-muted mb-4">
+              Teacher's Co-Pilot powered by Midas is an intelligent assistant that helps educators create engaging lessons, manage classroom activities, track student progress, and deliver interactive content seamlessly on smart boards and devices.
+            </p>
+            <p class="text-muted mb-5">
+              With real-time feedback, automated grading, and AI-driven content suggestions, it reduces teacher workload and enhances student learning outcomes.
+            </p>
+            <a href="https://teacherscopilot.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg px-5 py-3 shadow-lg hover:shadow-2xl transition-all">
+              Visit Official Site →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Extra CSS for enhanced hover effects (यो पनि index.html वा software.html को <style> वा css/style.css मा राख्नुहोस्) -->
+<style>
+  .hover-lift {
+    transition: all 0.4s ease;
+  }
+  .hover-lift:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+  }
+
+  .hover-zoom img {
+    transition: transform 0.6s ease, filter 0.6s ease;
+  }
+  .hover-zoom:hover img {
+    transform: scale(1.08);
+    filter: brightness(1.1);
+  }
+
+  .pulse-icon {
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.9; }
+  }
+
+  .btn-primary {
+    transition: all 0.3s ease;
+  }
+  .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(13, 110, 253, 0.4);
+  }
+</style>
+
+<!--Digital Palika -->
+
+  <!--Digital Palika -->
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row g-4 align-items-stretch">
+      <!-- Left Card: Two images stacked vertically with NO GAP + strong hover -->
+      <div class="col-lg-6">
+        <div class="card border-0 shadow-xl overflow-hidden h-100 position-relative hover-lift">
+          <div class="position-relative overflow-hidden">
+            <!-- First image (top) -->
+            <img 
+              src="images/digitalpalika1.jpg" 
+              alt="Teacher's Copilot" 
+              class="img-fluid w-100 transition-all duration-500 hover-zoom" 
+              style="display: block;"
+            >
+            <!-- Second image (bottom) – no gap -->
+            <img 
+              src="images/digitalpalika2.png" 
+              alt="Teacher using Midas" 
+              class="img-fluid w-100 transition-all duration-500 hover-zoom" 
+              style="display: block; margin-top: -4px;"
+            >
+          </div>
+
+          <!-- Subtle gradient overlay on hover -->
+          <div class="position-absolute top-0 start-0 w-100 h-100 bg-gradient-to-t from-primary/30 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-500"></div>
+        </div>
+      </div>
+
+      <!-- Right Card: Text explanation + enhanced hover -->
+      <!-- Right Card: Digital Palika with Core Features + Logo + Modern CSS -->
+<div class="col-lg-6">
+    <div class="card border-0 shadow-xl h-100 p-5 d-flex align-items-center hover-lift bg-gradient-to-br from-white to-gray-50">
+        <div class="text-center w-100">
+            <!-- Logo -->
+            <div class="mb-5">
+                <img 
+                    src="images/digitalpalika1.jpg" 
+                    alt="Digital Palika Logo" 
+                    style="max-height: 90px; width: auto; filter: drop-shadow(0 4px 8px rgba(0,0,0,0.1));"
+                >
+            </div>
+
+            <h3 class="fw-bold mb-4 text-primary">Digital Palika</h3>
+
+            <p class="lead text-muted mb-4">
+                Digital Palika is a smart cloud-based platform designed to help local municipalities digitize their services, enabling citizens to access government facilities easily through mobile and web while providing efficient management tools for palika staff.
+            </p>
+
+            <p class="text-muted mb-5">
+                With real-time tracking, automated workflows, and transparent service delivery, it reduces paperwork, saves time for officials and citizens, and strengthens local governance in Nepal.
+            </p>
+
+            <!-- Core Features – Modern bullet style with icons -->
+            <div class="features-list text-start mb-5">
+                <h5 class="fw-bold text-primary mb-4 text-center">Our Features</h5>
+                <ul class="list-unstyled row g-3">
+                    <li class="col-12 d-flex align-items-start feature-item">
+                        <i class="fas fa-users text-primary me-3 mt-1" style="font-size: 1.6rem;"></i>
+                        <span>Online access to citizen services and information</span>
+                    </li>
+                    <li class="col-12 d-flex align-items-start feature-item">
+                        <i class="fas fa-mobile-alt text-primary me-3 mt-1" style="font-size: 1.6rem;"></i>
+                        <span>Integrated mobile and web-based system</span>
+                    </li>
+                    <li class="col-12 d-flex align-items-start feature-item">
+                        <i class="fas fa-handshake text-primary me-3 mt-1" style="font-size: 1.6rem;"></i>
+                        <span>Active citizen participation in daily municipal activities</span>
+                    </li>
+                    <li class="col-12 d-flex align-items-start feature-item">
+                        <i class="fas fa-briefcase text-primary me-3 mt-1" style="font-size: 1.6rem;"></i>
+                        <span>Personal, business, and institutional information management</span>
+                    </li>
+                    <li class="col-12 d-flex align-items-start feature-item">
+                        <i class="fas fa-cogs text-primary me-3 mt-1" style="font-size: 1.6rem;"></i>
+                        <span>Automating workflow for maximum efficiency</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Button -->
+            <a href="https://digitalpalika.com/" target="_blank" rel="noopener noreferrer" 
+               class="btn btn-primary btn-lg px-5 py-3 shadow-lg hover:shadow-2xl transition-all">
+                Visit Official Site →
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Inline CSS for modern look (add this right after the card or in your style.css) -->
+<style>
+    .hover-lift {
+        transition: all 0.4s ease;
+    }
+    .hover-lift:hover {
+        transform: translateY(-12px);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2) !important;
+    }
+
+    .feature-item {
+        font-size: 1.05rem;
+        line-height: 1.6;
+        transition: all 0.3s ease;
+        padding: 0.75rem 1rem;
+        border-radius: 10px;
+        background: rgba(13, 110, 253, 0.05);
+    }
+    .feature-item:hover {
+        background: rgba(13, 110, 253, 0.15);
+        transform: translateX(8px);
+    }
+
+    .btn-primary {
+        transition: all 0.3s ease;
+        background: linear-gradient(45deg, #0d6efd, #0b5ed7);
+        border: none;
+    }
+    .btn-primary:hover {
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 15px 30px rgba(13, 110, 253, 0.4) !important;
+    }
+</style>
+</section>
+
+<!-- Extra CSS for enhanced hover effects (यो पनि index.html वा software.html को <style> वा css/style.css मा राख्नुहोस्) -->
+<style>
+  .hover-lift {
+    transition: all 0.4s ease;
+  }
+  .hover-lift:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+  }
+
+  .hover-zoom img {
+    transition: transform 0.6s ease, filter 0.6s ease;
+  }
+  .hover-zoom:hover img {
+    transform: scale(1.08);
+    filter: brightness(1.1);
+  }
+
+  .pulse-icon {
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.9; }
+  }
+
+  .btn-primary {
+    transition: all 0.3s ease;
+  }
+  .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(13, 110, 253, 0.4);
+  }
+</style>
+
+
+     <!-- 2. About Us – two-column layout -->
+    <section class="section bg-white py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">About Prabidhi Trade & Solution</h2>
+                    <p>Prabidhi Trade & Solution is a high-tech enterprise specialized in the research, development, production and sales of multimedia teaching and high-end display equipment. We have an independent core R&D technical team, a perfect production and sales after-sales team, and a service network spanning various provinces and cities across the country.</p>
+                    <p>Our main products include: LCD touch integrated machines, advertising machines, splicing screens, commercial displays, multimedia integrated machines, interactive electronic whiteboards, central control systems, and more. These products are widely used in teaching, training, and business fields.</p>
+                    <p><strong>Featured Products Include:</strong> All in One Capacitive Interactive Blackboard, Floor Stand Digital Signage Kiosk, and advanced splicing screens for large-scale video displays.</p>
+                </div>
+                <div class="col-lg-6">
+                    <img src="images/More.jpg" alt="Company Headquarters" class="img-fluid rounded-4 shadow-lg" style="height: 500px; object-fit: cover; width: 100%;">
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Impact Metrics / Stats – with counting animation -->
+<section class="section bg-light py-5 text-center">
+    <div class="container">
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-3 col-6">
+                <div class="stat-box p-4">
+                    <h2 class="count fw-bold text-primary mb-1" data-target="15000">0</h2>
+                    <p class="fs-5">Floorspace (m²)</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-box p-4">
+                    <h2 class="count fw-bold text-primary mb-1" data-target="200">0</h2>
+                    <p class="fs-5">Staff</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-box p-4">
+                    <h2 class="count fw-bold text-primary mb-1" data-target="20000000">0</h2>
+                    <p class="fs-5">Sales Output</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-box p-4">
+                    <h2 class="count fw-bold text-primary mb-1" data-target="30">0</h2>
+                    <p class="fs-5">R&D Engineers</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us – Complete Updated Version -->
+<section class="py-5 why-section bg-white">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5 position-relative display-5 text-dark">
+            Why Choose Prabidhi Trade & Solution?
+            <span class="underline-glow"></span>
+        </h2>
+
+        <div class="row g-4 justify-content-center">
+            <!-- Card 1 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="why-card card border-0 shadow-lg overflow-hidden h-100 position-relative glass-card" 
+                     data-bs-toggle="modal" data-bs-target="#modal-innovative">
+                    <img src="images/innovative-leader-card.jpg" 
+                         onerror="this.src='https://www.javsmartboard.com/cdn/shop/articles/Meet-Your-New-Tool-The-Interactive-Flat-Panel-137584_1100x.webp?v=1748153272'"
+                         alt="Innovative Technology" class="card-img-top" style="height: 240px; object-fit: cover;">
+                    <div class="card-body text-center p-4">
+                        <i class="fas fa-lightbulb fa-3x text-primary mb-3"></i>
+                        <h5 class="fw-bold mb-3">Innovative Technology Leader</h5>
+                        <p class="text-muted small">Next-gen displays & smart solutions</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="why-card card border-0 shadow-lg overflow-hidden h-100 position-relative glass-card" 
+                     data-bs-toggle="modal" data-bs-target="#modal-eco">
+                    <img src="images/eco-friendly-card.jpg" 
+                         onerror="this.src='https://knowhow.distrelec.com/wp-content/uploads/2024/05/GettyImages-1486996724.jpg?w=1920&h=1024&crop=1'"
+                         alt="Eco-Friendly" class="card-img-top" style="height: 240px; object-fit: cover;">
+                    <div class="card-body text-center p-4">
+                        <i class="fas fa-leaf fa-3x text-success mb-3"></i>
+                        <h5 class="fw-bold mb-3">Eco-Friendly Manufacturing</h5>
+                        <p class="text-muted small">Sustainable & green production</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="why-card card border-0 shadow-lg overflow-hidden h-100 position-relative glass-card" 
+                     data-bs-toggle="modal" data-bs-target="#modal-design">
+                    <img src="images/design-innovation-card.jpg" 
+                         onerror="this.src='https://www.smarttech.com/-/media/project/smart/www/education/interactive-displays/interactive-classroom-session-smart-board-engagement.jpg?h=800&iar=0&w=1200&rev=37b967908ab24dc198713668df45bc5f&hash=E073EFA05AF5A00841C84BA219921EA4'"
+                         alt="Design Innovation" class="card-img-top" style="height: 240px; object-fit: cover;">
+                    <div class="card-body text-center p-4">
+                        <i class="fas fa-drafting-compass fa-3x text-info mb-3"></i>
+                        <h5 class="fw-bold mb-3">Design Innovation & Versatility</h5>
+                        <p class="text-muted small">Sleek & adaptable for any space</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="why-card card border-0 shadow-lg overflow-hidden h-100 position-relative glass-card" 
+                     data-bs-toggle="modal" data-bs-target="#modal-support">
+                    <img src="images/customer-support-card.jpg" 
+                         onerror="this.src='https://retechtronics.com/cdn/shop/products/s-l1600_1_4500394c-97cf-4b71-b69d-84b4ceeb7fa3.jpg?v=1720058990&width=1273'"
+                         alt="Customer Support" class="card-img-top" style="height: 240px; object-fit: cover;">
+                    <div class="card-body text-center p-4">
+                        <i class="fas fa-headset fa-3x text-warning mb-3"></i>
+                        <h5 class="fw-bold mb-3">Customer-Centric Support</h5>
+                        <p class="text-muted small">Lifetime service & expert help</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modal 1: Innovative -->
+<div class="modal fade" id="modal-innovative" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-fullscreen">
+        <div class="modal-content border-0">
+            <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-4 z-3" data-bs-dismiss="modal" aria-label="Close"></button>
+            <div class="modal-body p-0 d-flex flex-column flex-lg-row h-100 position-relative">
+                <!-- Attractive Black Back Arrow -->
+                <button type="button" class="back-arrow-btn btn btn-link position-absolute top-0 start-0 m-4 z-3" data-bs-dismiss="modal" aria-label="Back">
+                    <i class="fas fa-arrow-left fa-2x text-dark"></i>
+                </button>
+
+                <div class="col-lg-7 p-0 position-relative overflow-hidden">
+                    <img id="innovative-img" src="images/innovative-leader-main.jpg" 
+                         onerror="this.src='https://www.javsmartboard.com/cdn/shop/articles/Meet-Your-New-Tool-The-Interactive-Flat-Panel-137584_1100x.webp?v=1748153272'"
+                         class="w-100 h-100 object-fit-cover hover-scale" alt="Innovative Display">
+                </div>
+                <div class="col-lg-5 p-5 d-flex flex-column justify-content-center glass-content">
+                    <h2 class="fw-bold mb-4 text-dark">Innovative Technology Leader</h2>
+                    <ul class="list-unstyled fs-5 mb-5 points-list">
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-primary me-3 fs-4"></i>4K/8K ultra-high resolution displays</li>
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-primary me-3 fs-4"></i>AI-enhanced image & touch processing</li>
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-primary me-3 fs-4"></i>120Hz–240Hz refresh rates</li>
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-primary me-3 fs-4"></i>Seamless multi-device integration</li>
+                    </ul>
+                    <p class="lead mb-5 fst-italic text-secondary">"Over 500+ schools & offices trust us in Nepal."</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="https://wa.me/9779811345385" target="_blank" class="btn btn-success btn-lg px-5"><i class="fab fa-whatsapp me-2"></i>Chat on WhatsApp</a>
+                        <a href="tel:+9779811345385" class="btn btn-primary btn-lg px-5"><i class="fas fa-phone me-2"></i>Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal 2: Eco-Friendly -->
+<div class="modal fade" id="modal-eco" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-fullscreen">
+        <div class="modal-content border-0">
+            <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-4 z-3" data-bs-dismiss="modal" aria-label="Close"></button>
+            <div class="modal-body p-0 d-flex flex-column flex-lg-row h-100 position-relative">
+                <button type="button" class="back-arrow-btn btn btn-link position-absolute top-0 start-0 m-4 z-3" data-bs-dismiss="modal" aria-label="Back">
+                    <i class="fas fa-arrow-left fa-2x text-dark"></i>
+                </button>
+                <div class="col-lg-7 p-0 position-relative overflow-hidden">
+                    <img id="eco-img" src="images/eco-friendly-main.jpg" 
+                         onerror="this.src='https://knowhow.distrelec.com/wp-content/uploads/2024/05/GettyImages-1486996724.jpg?w=1920&h=1024&crop=1'"
+                         class="w-100 h-100 object-fit-cover hover-scale" alt="Eco Manufacturing">
+                </div>
+                <div class="col-lg-5 p-5 d-flex flex-column justify-content-center glass-content">
+                    <h2 class="fw-bold mb-4 text-dark">Eco-Friendly Manufacturing</h2>
+                    <ul class="list-unstyled fs-5 mb-5 points-list">
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-success me-3 fs-4"></i>RoHS & REACH compliant materials</li>
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-success me-3 fs-4"></i>Recyclable packaging & low-waste</li>
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-success me-3 fs-4"></i>Energy-efficient production processes</li>
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-success me-3 fs-4"></i>Carbon footprint reduction initiatives</li>
+                    </ul>
+                    <p class="lead mb-5 fst-italic text-secondary">"We reduced e-waste by 42% last year."</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="https://wa.me/9779811345385" target="_blank" class="btn btn-success btn-lg px-5"><i class="fab fa-whatsapp me-2"></i>Chat on WhatsApp</a>
+                        <a href="tel:+9779811345385" class="btn btn-primary btn-lg px-5"><i class="fas fa-phone me-2"></i>Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal 3: Design Innovation -->
+<div class="modal fade" id="modal-design" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-fullscreen">
+        <div class="modal-content border-0">
+            <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-4 z-3" data-bs-dismiss="modal" aria-label="Close"></button>
+            <div class="modal-body p-0 d-flex flex-column flex-lg-row h-100 position-relative">
+                <button type="button" class="back-arrow-btn btn btn-link position-absolute top-0 start-0 m-4 z-3" data-bs-dismiss="modal" aria-label="Back">
+                    <i class="fas fa-arrow-left fa-2x text-dark"></i>
+                </button>
+                <div class="col-lg-7 p-0 position-relative overflow-hidden">
+                    <img id="design-img" src="images/design-innovation-main.jpg" 
+                         onerror="this.src='https://www.smarttech.com/-/media/project/smart/www/education/interactive-displays/interactive-classroom-session-smart-board-engagement.jpg?h=800&iar=0&w=1200&rev=37b967908ab24dc198713668df45bc5f&hash=E073EFA05AF5A00841C84BA219921EA4'"
+                         class="w-100 h-100 object-fit-cover hover-scale" alt="Design Versatility">
+                </div>
+                <div class="col-lg-5 p-5 d-flex flex-column justify-content-center glass-content">
+                    <h2 class="fw-bold mb-4 text-dark">Design Innovation & Versatility</h2>
+                    <ul class="list-unstyled fs-5 mb-5 points-list">
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-info me-3 fs-4"></i>Ultra-slim bezel-less modern design</li>
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-info me-3 fs-4"></i>Wall, stand, mobile & custom options</li>
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-info me-3 fs-4"></i>Custom colors & finishes available</li>
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-info me-3 fs-4"></i>Ideal for education, business & retail</li>
+                    </ul>
+                    <p class="lead mb-5 fst-italic text-secondary">"Designed for any space in Nepal."</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="https://wa.me/9779811345385" target="_blank" class="btn btn-success btn-lg px-5"><i class="fab fa-whatsapp me-2"></i>Chat on WhatsApp</a>
+                        <a href="tel:+9779811345385" class="btn btn-primary btn-lg px-5"><i class="fas fa-phone me-2"></i>Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal 4: Customer-Centric Support -->
+<div class="modal fade" id="modal-support" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-fullscreen">
+        <div class="modal-content border-0">
+            <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-4 z-3" data-bs-dismiss="modal" aria-label="Close"></button>
+            <div class="modal-body p-0 d-flex flex-column flex-lg-row h-100 position-relative">
+                <button type="button" class="back-arrow-btn btn btn-link position-absolute top-0 start-0 m-4 z-3" data-bs-dismiss="modal" aria-label="Back">
+                    <i class="fas fa-arrow-left fa-2x text-dark"></i>
+                </button>
+                <div class="col-lg-7 p-0 position-relative overflow-hidden">
+                    <img id="support-img" src="images/customer-support-main.jpg" 
+                         onerror="this.src='https://retechtronics.com/cdn/shop/products/s-l1600_1_4500394c-97cf-4b71-b69d-84b4ceeb7fa3.jpg?v=1720058990&width=1273'"
+                         class="w-100 h-100 object-fit-cover hover-scale" alt="Support Service">
+                </div>
+                <div class="col-lg-5 p-5 d-flex flex-column justify-content-center glass-content">
+                    <h2 class="fw-bold mb-4 text-dark">Customer-Centric Support</h2>
+                    <ul class="list-unstyled fs-5 mb-5 points-list">
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-warning me-3 fs-4"></i>3-year comprehensive onsite warranty</li>
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-warning me-3 fs-4"></i>Free installation & staff training</li>
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-warning me-3 fs-4"></i>24/7 technical support hotline</li>
+                        <li class="mb-4 point-item text-dark"><i class="fas fa-check-circle text-warning me-3 fs-4"></i>Dedicated help for large projects</li>
+                    </ul>
+                    <p class="lead mb-5 fst-italic text-secondary">"Over 2,000+ happy clients – your satisfaction first."</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="https://wa.me/9779811345385" target="_blank" class="btn btn-success btn-lg px-5"><i class="fab fa-whatsapp me-2"></i>Chat on WhatsApp</a>
+                        <a href="tel:+9779811345385" class="btn btn-primary btn-lg px-5"><i class="fas fa-phone me-2"></i>Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CSS -->
+<style>
+    .why-section { background: #ffffff; }
+    .underline-glow {
+        position: absolute;
+        bottom: -14px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 160px;
+        height: 5px;
+        background: linear-gradient(90deg, transparent, #0d6efd, #6610f2, transparent);
+        border-radius: 4px;
+        animation: glow 4s infinite alternate;
+    }
+    @keyframes glow {
+        0% { opacity: 0.6; filter: blur(1px); }
+        100% { opacity: 1; filter: blur(0); }
+    }
+    .glass-card {
+        background: rgba(255,255,255,0.9);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(13,110,253,0.15);
+        border-radius: 16px;
+        transition: all 0.4s ease;
+    }
+    .glass-card:hover {
+        transform: translateY(-12px);
+        box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+        border-color: #0d6efd;
+    }
+    .glass-content {
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-left: 1px solid rgba(0,0,0,0.08);
+        box-shadow: inset 0 0 20px rgba(0,0,0,0.05);
+        padding: 3rem !important;
+    }
+    .glass-content h2,
+    .glass-content p,
+    .glass-content li { color: #111 !important; }
+    .glass-content .text-secondary { color: #555 !important; }
+    .hover-scale:hover { transform: scale(1.05); transition: transform 0.6s ease; }
+    .point-item {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.6s ease-out;
+        padding: 0.75rem 1rem;
+        border-radius: 8px;
+    }
+    .point-item.visible { opacity: 1; transform: translateY(0); }
+    .point-item:hover {
+        transform: translateX(12px) scale(1.02);
+        background: rgba(13,110,253,0.08);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    /* Back Arrow Button */
+    .back-arrow-btn {
+        background: rgba(255, 255, 255, 0.9);
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        transition: all 0.3s ease;
+        z-index: 1050;
+    }
+    .back-arrow-btn:hover {
+        transform: scale(1.15) translateX(-5px);
+        background: rgba(255, 255, 255, 1);
+        box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+        border: 2px solid #0d6efd;
+    }
+    .back-arrow-btn i {
+        color: #000000;
+        transition: transform 0.3s ease;
+    }
+    .back-arrow-btn:hover i {
+        transform: translateX(-3px);
+    }
+</style>
+
+<!-- JavaScript for animations -->
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const modals = document.querySelectorAll('.modal');
+
+        modals.forEach(modal => {
+            modal.addEventListener('show.bs.modal', function () {
+                // Image slide from top
+                const img = modal.querySelector('img');
+                img.style.opacity = '0';
+                img.style.transform = 'translateY(-100px) scale(0.95)';
+                setTimeout(() => {
+                    img.style.opacity = '1';
+                    img.style.transform = 'translateY(0) scale(1)';
+                }, 100);
+
+                // Sequential bullets
+                const points = modal.querySelectorAll('.point-item');
+                points.forEach((point, index) => {
+                    point.classList.remove('visible');
+                    setTimeout(() => {
+                        point.classList.add('visible');
+                    }, 400 + index * 300);
+                });
+            });
+
+            modal.addEventListener('hidden.bs.modal', function () {
+                const points = modal.querySelectorAll('.point-item');
+                points.forEach(point => point.classList.remove('visible'));
+            });
+        });
+    });
+</script>
+
+    <!-- FAQ Accordion -->
+    <section class="section bg-white">
+        <div class="container">
+            <h2 class="text-center mb-5">Frequently Asked Questions</h2>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            How long is the Warranty time?
+                        </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse">
+                        <div class="accordion-body">Up to 5 years.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                            How long is the Shipment/Delivery time?
+                        </button>
+                    </h2>
+                    <div id="faq2" class="accordion-collapse collapse">
+                        <div class="accordion-body">It depends on the order quantity and product models.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                            What are the main fields of use?
+                        </button>
+                    </h2>
+                    <div id="faq3" class="accordion-collapse collapse">
+                        <div class="accordion-body">Education, business, and commercial fields.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event & News Feed -->
+  
+
+    <!-- Quote Request Section -->
+    <section class="section bg-primary text-white text-center py-5">
+        <div class="container">
+            <h2>Get a Free Quote</h2>
+            <p>Our professional sales team are waiting for your consultation</p>
+            <form class="row g-3 justify-content-center mt-4">
+                <div class="col-md-6">
+                    <input type="email" class="form-control" placeholder="Email *" required id="email">
+                    <small class="text-light" data-for="email" data-max="100">0/100</small>
+                </div>
+                <div class="col-md-6">
+                    <input type="tel" class="form-control" placeholder="Mobile" id="mobile">
+                    <small class="text-light" data-for="mobile" data-max="16">0/16</small>
+                </div>
+                <div class="col-md-6">
+                    <input type="text" class="form-control" placeholder="Name" id="name">
+                    <small class="text-light" data-for="name" data-max="100">0/100</small>
+                </div>
+                <div class="col-md-6">
+                    <input type="text" class="form-control" placeholder="Company Name" id="company">
+                    <small class="text-light" data-for="company" data-max="200">0/200</small>
+                </div>
+                <div class="col-12">
+                    <textarea class="form-control" rows="4" placeholder="Message" id="message"></textarea>
+                    <small class="text-light" data-for="message" data-max="1000">0/1000</small>
+                </div>
+                <div class="col-12">
+                    <button type="submit" class="btn btn-light btn-lg">Submit</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+</main>
+
+
+<!-- Floating Sidebar (same on all pages) -->
+<!-- Floating Sidebar – EXACT same as your home page -->
+<div class="floating-sidebar">
+    <a href="#" class="sidebar-icon message" title="Send Message / Get Quote">
+        <i class="fas fa-envelope"></i>
+    </a>
+    <a href="tel:+919811345385" class="sidebar-icon phone" title="Call Us">
+        <i class="fas fa-phone"></i>
+    </a>
+    <a href="https://wa.me/919811345385" target="_blank" class="sidebar-icon whatsapp" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="#" class="sidebar-icon message" title="Live Support / Inquiry">
+        <i class="fas fa-comment-dots"></i>
+    </a>
+</div>
+
+<!-- Get a Free Quote / Feedback Modal -->
+<div class="modal fade" id="quoteModal" tabindex="-1" aria-labelledby="quoteModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-dark text-white border-0 shadow-lg rounded-4">
+            <div class="modal-header border-0 pb-0">
+                <h5 class="modal-title fs-3 fw-bold" id="quoteModalLabel">Drop Your Feedback / Get Quote</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4 p-md-5">
+                <p class="text-center lead mb-5 fw-light">Our team will get back to you within 24–48 hours</p>
+                <form id="quoteFormModal">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Full Name *</label>
+                            <input type="text" name="name" class="form-control bg-secondary text-white border-0" required id="modalName">
+                            <small class="text-muted d-block mt-1 counter" data-for="modalName" data-max="100">0/100</small>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Phone (+977) *</label>
+                            <input type="tel" name="phone" class="form-control bg-secondary text-white border-0" required id="modalPhone">
+                            <small class="text-muted d-block mt-1 counter" data-for="modalPhone" data-max="16">0/16</small>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Email (optional)</label>
+                            <input type="email" name="email" class="form-control bg-secondary text-white border-0" id="modalEmail">
+                            <small class="text-muted d-block mt-1 counter" data-for="modalEmail" data-max="100">0/100</small>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Company Name (optional)</label>
+                            <input type="text" name="company" class="form-control bg-secondary text-white border-0" id="modalCompany">
+                            <small class="text-muted d-block mt-1 counter" data-for="modalCompany" data-max="200">0/200</small>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label fw-semibold">Your Message / Requirements *</label>
+                            <textarea name="message" class="form-control bg-secondary text-white border-0" rows="5" required id="modalMessage" maxlength="1000"></textarea>
+                            <small class="text-muted d-block mt-1 counter" data-for="modalMessage" data-max="1000">0/1000</small>
+                        </div>
+                    </div>
+                    <div class="text-center mt-5">
+                        <button type="submit" id="modalSubmitBtn" class="btn btn-primary btn-lg px-5 py-3 fw-bold">
+                            Submit Feedback
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Success Popup Modal -->
+<div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-success text-white text-center border-0 shadow-lg rounded-4">
+            <div class="modal-body py-5">
+                <i class="fas fa-check-circle fa-6x mb-4"></i>
+                <h3 class="mb-3">Thank You!</h3>
+                <p class="lead mb-0">Your feedback / quote request has been received successfully.<br>We'll get back to you soon!</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<div id="footer-placeholder"></div>
+
+<script>
+    fetch('footer.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('footer-placeholder').innerHTML = data;
+        })
+        .catch(err => console.error('Footer load error:', err));
+</script>
+<script>
+    (function() {
+        const slides = document.querySelectorAll('.carousel-slides .slide');
+        if (slides.length < 2) {
+            console.log("Only " + slides.length + " slides found");
+            return;
+        }
+
+        let current = 0;
+        setInterval(() => {
+            slides[current].classList.remove('active');
+            current = (current + 1) % slides.length;
+            slides[current].classList.add('active');
+            console.log("Switched to slide " + (current + 1));
+        }, 3000); // 3 seconds for testing – change back to 4500 later
+    })();
+</script>
+<script>
+    // Simple Number Count-Up – starts automatically
+    (function() {
+        const counters = document.querySelectorAll('.count');
+        if (counters.length === 0) {
+            console.log("No count elements found");
+            return;
+        }
+
+        counters.forEach(counter => {
+            const target = parseInt(counter.getAttribute('data-target'), 10);
+            let current = 0;
+            const increment = target / 400; // adjust for speed (higher = faster)
+
+            const update = () => {
+                current += increment;
+                if (current < target) {
+                    counter.textContent = Math.ceil(current).toLocaleString();
+                    requestAnimationFrame(update);
+                } else {
+                    counter.textContent = target.toLocaleString();
+                }
+            };
+
+            // Start counting (delay 500ms so it's visible on load)
+            setTimeout(() => {
+                update();
+            }, 500);
+        });
+    })();
+</script>
+<!-- Load shared Quote Modal in all pages -->
+<script>
+    // Only load modal if it's not already present (prevents duplicate)
+    if (!document.getElementById('quoteModal')) {
+        fetch('quote-modal.html')
+            .then(response => response.text())
+            .then(data => {
+                document.body.insertAdjacentHTML('beforeend', data);
+                console.log('Quote modal loaded successfully');
+            })
+            .catch(err => console.error('Modal load error:', err));
+    }
+</script>
+<!-- Load shared Quote Modal + global submit/firework handler -->
+<!-- Load shared Quote Modal -->
+<script>
+    if (!document.getElementById('quoteModal')) {
+        fetch('quote-modal.html')
+            .then(response => response.text())
+            .then(data => {
+                document.body.insertAdjacentHTML('beforeend', data);
+                console.log('Quote modal loaded');
+            })
+            .catch(err => console.error('Modal load error:', err));
+    }
+
+    // Open modal on envelope click
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.sidebar-icon.message').forEach(el => {
+            el.addEventListener('click', e => {
+                e.preventDefault();
+                const modal = new bootstrap.Modal(document.getElementById('quoteModal'));
+                modal.show();
+            });
+        });
+    });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+// Initialize EmailJS (use your real keys)
+emailjs.init({
+    publicKey: "SLsnPilrHTk4d0Bh9"   // ← your public key
+});
+
+// Character counters
+document.querySelectorAll('.counter').forEach(counter => {
+    const input = document.getElementById(counter.dataset.for);
+    if (!input) return;
+
+    const updateCounter = () => {
+        const len = input.value.length;
+        const max = parseInt(counter.dataset.max, 10);
+        counter.textContent = `${len}/${max}`;
+        if (len > max * 0.9) {
+            counter.style.color = '#dc3545';
+            counter.style.fontWeight = 'bold';
+        } else if (len > max * 0.7) {
+            counter.style.color = '#fd7e14';
+        } else {
+            counter.style.color = '#6c757d';
+            counter.style.fontWeight = 'normal';
+        }
+    };
+
+    input.addEventListener('input', updateCounter);
+    updateCounter();
+});
+
+// Form submit with EmailJS + success popup
+document.getElementById('quoteFormModal').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const submitBtn = document.getElementById('modalSubmitBtn');
+    submitBtn.disabled = true;
+    const originalText = submitBtn.innerHTML;
+    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i> Sending...';
+
+    const formData = new FormData(this);
+    const templateParams = {
+        name: formData.get('name') || 'Not provided',
+        phone: formData.get('phone') || 'Not provided',
+        email: formData.get('email') || 'Not provided',
+        company: formData.get('company') || 'Not provided',
+        message: formData.get('message') || 'No message',
+        time: new Date().toLocaleString('en-US', { timeZone: 'Asia/Kathmandu' }),
+        page: "Home Page - Get Quote / Feedback"
+    };
+
+    emailjs.send("service_9mq9jdq", "template_zsm1tvh", templateParams)  // ← your service & template ID
+        .then(() => {
+            // Success popup
+            const successModal = new bootstrap.Modal(document.getElementById('successModal'));
+            successModal.show();
+
+            // Reset form & counters
+            this.reset();
+            document.querySelectorAll('.counter').forEach(c => {
+                c.textContent = `0/${c.dataset.max}`;
+                c.style.color = '#6c757d';
+                c.style.fontWeight = 'normal';
+            });
+        })
+        .catch(err => {
+            console.error('EmailJS error:', err);
+            alert('Sorry, failed to send. Please try WhatsApp or call us.');
+        })
+        .finally(() => {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalText;
+        });
+});
+</script>
+<script>
+// Smooth scrolling for all internal # links (including from other pages)
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+    });
+});
+</script>
+
+</body>
+</html>
